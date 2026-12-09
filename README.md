@@ -1,5 +1,7 @@
 # harness-maze
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 书《Harness 工程：Codex 智能游戏开发入门》（xr-know-022）配套仓——合法幽灵竞速迷宫（React + TypeScript H5）。
 
 ```bash
