@@ -1,0 +1,247 @@
+{
+  "_schema": "code-suite-handoff v1",
+  "_note": "写书的事实底，非逐字引用源。book 引用该 tag 的终态文件(带 source=)；此清单供作者对账建造顺序。",
+  "project": "harness-maze",
+  "tag": "v0.1.2-20261120",
+  "stack": "react-ts",
+  "gate_proof": {
+    "tag": "v0.1.2-20261120",
+    "checked_at": "2026-11-20T06:56:39+00:00",
+    "verified": false,
+    "all_green": true,
+    "method": "operator-asserted"
+  },
+  "function_tree": [
+    {
+      "fn_id": "M01.F01.I01",
+      "name": "generatePack 确定性产包",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "name": "validateMapSpec/gridHash 规格校验",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F02.I02",
+      "name": "bfsSolvable 连通自证",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F03.I01",
+      "name": "isValidPackNo/packSize 包号守卫",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "name": "createRun/playerInput 引擎推进",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "name": "ghostCellAt 离散取位",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F03.I01",
+      "name": "assertWalkLegal 走线认证",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "name": "safeLocalStorage 探活降级",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "name": "saveGhost 双键原子写",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F03.I01",
+      "name": "isPersonalBest/compareGhost 判定",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "name": "App 三屏路由壳",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F01.I02",
+      "name": "键盘四向输入入口",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "name": "PackSelect 选包屏",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F03.I01",
+      "name": "MazeSelect 选图卡片",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F01.I01",
+      "name": "BoardView 棋盘视图",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F02.I01",
+      "name": "Hud 计时条",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F03.I01",
+      "name": "TouchPad 四向按钮",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F04.I01",
+      "name": "FinishPanel 完赛结算",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F05.I01",
+      "name": "GhostPanel 幽灵成绩册",
+      "type": "标签页",
+      "status": "已上线"
+    }
+  ],
+  "trace": [],
+  "source_index": [
+    {
+      "fn_id": "M01.F01.I01",
+      "source_paths": [
+        "src\\lib\\generator.ts"
+      ]
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "source_paths": [
+        "src\\lib\\map.ts"
+      ]
+    },
+    {
+      "fn_id": "M01.F02.I02",
+      "source_paths": [
+        "src\\lib\\map.ts"
+      ]
+    },
+    {
+      "fn_id": "M01.F03.I01",
+      "source_paths": [
+        "src\\lib\\generator.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "source_paths": [
+        "src\\lib\\engine.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "source_paths": [
+        "src\\lib\\engine.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F03.I01",
+      "source_paths": [
+        "src\\lib\\walk.ts"
+      ]
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "source_paths": [
+        "src\\lib\\storage.ts"
+      ]
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "source_paths": [
+        "src\\lib\\ghosts.ts"
+      ]
+    },
+    {
+      "fn_id": "M03.F03.I01",
+      "source_paths": [
+        "src\\lib\\ghosts.ts"
+      ]
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "source_paths": [
+        "src\\App.tsx"
+      ]
+    },
+    {
+      "fn_id": "M04.F01.I02",
+      "source_paths": [
+        "src\\App.tsx"
+      ]
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "source_paths": [
+        "src\\ui\\PackSelect.tsx"
+      ]
+    },
+    {
+      "fn_id": "M04.F03.I01",
+      "source_paths": [
+        "src\\ui\\MazeSelect.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F01.I01",
+      "source_paths": [
+        "src\\ui\\BoardView.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F02.I01",
+      "source_paths": [
+        "src\\ui\\Hud.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F03.I01",
+      "source_paths": [
+        "src\\ui\\TouchPad.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F04.I01",
+      "source_paths": [
+        "src\\ui\\FinishPanel.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F05.I01",
+      "source_paths": [
+        "src\\ui\\GhostPanel.tsx"
+      ]
+    }
+  ]
+}
