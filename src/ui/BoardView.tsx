@@ -30,6 +30,7 @@ export function BoardView(props: {
 
   return (
     <div
+      data-fn="M05.F01.I01"
       className="relative mx-auto aspect-square w-full max-w-md select-none overflow-hidden rounded-lg border-2 border-white/15 bg-neutral-950"
       role="img"
       aria-label={`迷宫 ${spec.name}`}

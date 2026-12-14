@@ -48,6 +48,16 @@ skip 的测试有覆盖。这些都不该由你自行「修好」——你能做
 - **trace 秒完成**：L5 会复用 30 分钟内的旧 trace——刚改完测试却秒过，先疑复用，删旧 trace 重跑
 - **aspnetcore**：「trace.json 陈旧」红 = L4 testhost 锁住 gen-trace 二次 rebuild——
   先手跑 gen-trace，再在窗口内重跑门禁
+- **Bash cwd 跨调用漂移（Windows 实证）**：不带 `cd` 的命令会落进**上一个调用**的工作目录
+  （常是隔壁仓）——`gate.py` 找不到路径白跑一次、`git add/commit` 落错仓空提交都有实录
+  （2026-12-10 双实付）。**每条 Bash 命令自带绝对 `cd`**，后台任务（run_in_background）
+  同样受累且更隐蔽：exit 0 ≠ 门跑过，先读输出确认真的跑了目标仓
+- **官方绿证要机器空闲窗**：saas 前端三仓 + e2e 的 L4 共占 5101/saas_test，**必须串行**；
+  被官方绿证卡的「补跑」类任务等批量负载清完再跑，并行重负载 = vitest 超时假红
+  （rc=4294967295 = 强杀签名，非断言红）
+- **gh 盯守两坑**：`gh run rerun` 钉**原 commit + 旧 ci.yml**——修了 ci.yml 的红必须删 tag
+  重打重推才生效（见 `docs/conventions/tag.md` §6.1 CI 红修 retag 协议）；`gh run list --commit`
+  短 SHA 静默返回空 → 盯守永真自旋，要全 SHA
 
 ## 反循环
 

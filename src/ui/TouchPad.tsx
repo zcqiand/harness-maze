@@ -23,6 +23,7 @@ export function TouchPad(props: { onDir: (dir: Dir) => void }): JSX.Element {
 
   return (
     <div
+      data-fn="M05.F03.I01"
       className="mx-auto mt-4 grid w-44 grid-cols-3 grid-rows-2 gap-2"
       aria-label="触屏方向键"
     >

@@ -21,14 +21,14 @@ export function GhostPanel(props: {
 
   if (ghost === null && sealed === null) {
     return (
-      <section className="rounded-lg border border-white/10 bg-neutral-900/80 px-4 py-3 text-neutral-400">
+      <section data-fn="M05.F05.I01" className="rounded-lg border border-white/10 bg-neutral-900/80 px-4 py-3 text-neutral-400">
         暂无幽灵
       </section>
     );
   }
 
   return (
-    <section className="rounded-lg border border-white/10 bg-neutral-900/80 px-4 py-3">
+    <section data-fn="M05.F05.I01" className="rounded-lg border border-white/10 bg-neutral-900/80 px-4 py-3">
       <h3 className="text-xs font-semibold tracking-widest text-neutral-400 uppercase">成绩册</h3>
       {ghost !== null && (
         <div className="mt-2 flex items-baseline gap-3">

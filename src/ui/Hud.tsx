@@ -20,7 +20,7 @@ export function Hud(props: { run: RunState }): JSX.Element {
         : "bg-neutral-800 text-neutral-400";
 
   return (
-    <div className="flex items-baseline gap-3">
+    <div data-fn="M05.F02.I01" className="flex items-baseline gap-3">
       <span className={`rounded px-2 py-0.5 text-xs ${phaseClass}`}>
         {run.phase === "running" && (
           <span className="rec-blink mr-1 inline-block h-2 w-2 rounded-full bg-red-500 align-middle" />

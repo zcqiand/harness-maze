@@ -19,7 +19,7 @@ export function MazeSelect(props: {
   onSelect: (mapIndex: number) => void;
 }): JSX.Element {
   return (
-    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <div data-fn="M04.F03.I01" className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {props.mazes.map((m) =>
         m.sealed ? (
           <button

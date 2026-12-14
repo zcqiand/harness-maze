@@ -23,7 +23,7 @@ export function PackSelect(props: {
   };
 
   return (
-    <section>
+    <section data-fn="M04.F02.I01">
       <h2 className="text-sm font-semibold tracking-widest text-neutral-400 uppercase">选包</h2>
       <div className="mt-3 flex flex-wrap gap-3">
         {PACK_LIST.map((n) => (

@@ -22,7 +22,7 @@ export function FinishPanel(props: {
       : `${diff >= 0 ? "+" : "-"}${formatMs(Math.abs(diff))}`;
 
   return (
-    <section className="rounded-lg border border-white/10 bg-neutral-900/80 px-4 py-3">
+    <section data-fn="M05.F04.I01" className="rounded-lg border border-white/10 bg-neutral-900/80 px-4 py-3">
       <div className="flex items-baseline gap-3">
         <span className="rounded bg-emerald-900/60 px-2 py-0.5 text-xs text-emerald-300">
           完赛

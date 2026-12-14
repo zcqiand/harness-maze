@@ -185,6 +185,7 @@ function GameScreen(props: {
   }, [phase]);
 
   // 键盘：WASD + 方向键 + Esc（窗口事件路径零依赖限界不写 RTL 测试——snake 先例豁免）
+  // @entry M04.F01.I02 键盘四向输入入口（KEY_DIR 键位表）；触屏四向同入 playerInput
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const dir = KEY_DIR[e.key];
@@ -343,7 +344,7 @@ export default function App() {
   const [screen, setScreen] = useState<Screen>({ kind: "packs" });
 
   return (
-    <main className="min-h-screen bg-neutral-950 px-4 py-6 text-neutral-100">
+    <main data-fn="M04.F01.I01" className="min-h-screen bg-neutral-950 px-4 py-6 text-neutral-100">
       <div className="mx-auto max-w-3xl">
         <h1 className="mb-6 text-xl font-bold tracking-wide text-white">合法幽灵竞速</h1>
         {screen.kind === "packs" && (
